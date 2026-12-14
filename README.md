@@ -1,4 +1,4 @@
-# Python Pre-Work – Second Brain
+# Python Foundations Pre-Work (ReDI)
 
 Personal study notes, cheatsheets, and practice scripts created while completing Codecademy's **Python for Programmers** course as pre-work for a foundational Python program.
 
